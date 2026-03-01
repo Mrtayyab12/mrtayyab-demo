@@ -1,7 +1,6 @@
 #include<iostream>
 using namespace std;
-
 int main() {
-    cout<<"Hello Git!";
+    cout<<"Git is powerful!";
     return 0;
 }
